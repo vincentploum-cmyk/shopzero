@@ -45,3 +45,6 @@ test-results/
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Sandbox export artifacts
+mnt/
